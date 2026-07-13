@@ -1,44 +1,36 @@
-# 💪 Apex Ops
+# Apex Ops
 
-**Preparação física. Treino operacional. Condição de combate.**
+**Preparação física, desempenho humano e condicionamento operacional baseado em evidências.**
 
----
+## Classificação do repositório
 
-## O que é?
+Este repositório é o **hub conceitual e de planejamento** da frente Apex Ops. Ele organiza a proposta da marca, áreas de atuação e futuros produtos. Não deve ser interpretado, no estado atual, como um aplicativo completo ou sistema em produção.
 
-O **Apex Ops** é o braço de condicionamento físico e preparação operacional do ecossistema Núcleo Tático. Aqui desenvolvemos:
+## Proposta
 
-- 🏋️ **Treino para TAF** — Teste de Aptidão Física (PM, bombeiros, militares)
-- 🎯 **Condicionamento operacional** — Força, resistência, agilidade tática
-- 📊 **FitData Analytics** — Análise de desempenho, biomecânica, periodização
-- 🍎 **Nutrição operacional** — Dietas para operações de longa duração
+A Apex Ops conecta Educação Física, ciência do treinamento e demandas de profissionais de segurança pública, militares e candidatos a testes físicos.
 
----
+## Frentes planejadas
 
-## Cursos e Produtos
+- preparação para TAF;
+- força, resistência, potência, agilidade e mobilidade;
+- corrida, natação e treinamento operacional;
+- prevenção de lesões e retorno progressivo;
+- análise de desempenho e acompanhamento de indicadores;
+- conteúdos técnico-científicos para atletas táticos.
 
-| Código | Nome | Público |
-|--------|------|---------|
-| NT-PEF-001 | Preparação Física para TAF | Aspirantes a PM/Bombeiros |
-| NT-ESP-002 | Condicionamento para Operações Táticas | ATE, COPE, tropas especiais |
-| NT-OUT-001 | Sobrevivência e Condicionamento Outdoor | Montanhistas, trilheiros |
+## Base profissional e científica
 
----
+A proposta é desenvolvida a partir da formação e atuação de **Matheus Florindo de Deus** em Educação Física, preparação física, segurança pública e pesquisa no Grupo de Fisiologia Translacional do CEFD/UFES.
 
-## Tecnologia
+## Status
 
-- **Biomecânica:** Python, OpenSim, Motion Capture
-- **Analytics:** Dashboards de desempenho, ML para previsão de lesões
-- **Wearables:** Integração com smartwatches e sensores
+**Marca e linha de produtos em estruturação.**
 
----
+À medida que aplicativos, dashboards, protocolos ou programas forem publicados, este repositório será atualizado com links, arquitetura, evidências e estudos de caso.
 
-## Repositórios Relacionados
+## Ecossistema
 
-- [Núcleo Tático](https://github.com/matheusflorindo32/nucleo-tatico) — Concursos e cursos
-- [Tropa Científica](https://github.com/matheusflorindo32/tropa-cientifica) — IA e automação
-- [Primeiros Socorros NT](https://github.com/matheusflorindo32/primeiros-socorros-nt) — APH e SBV
-
----
-
-**ADSUMUS!** 🎖️
+- Tropa Científica: https://www.tropacientifica.com
+- Núcleo Tático: https://www.nucleotatico.com
+- GitHub: https://github.com/matheusflorindo32
